@@ -30,3 +30,7 @@ No new database migration was added because my assigned fix the C2 involved slot
 
 - Self-check day 2026-11-28: line 27 at 2026-11-28T06:13:27+05:30: grid PL-F1 2026-12-11: slot statuses or prices differ.
 - Proof day 2026-12-05: fingerprint 2d2a21d64d.
+
+## One thing I learned
+
+While working on this project, I learned that fixing a bug requires understanding its root cause instead of just changing the code immediately. I also learned that testing is important because it helps verify whether the changes work correctly and whether the existing features are still functioning.
