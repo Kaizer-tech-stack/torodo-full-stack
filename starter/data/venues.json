@@ -6,12 +6,9 @@
       "name": "Khelbaadi Vijay Nagar",
       "area": "Vijay Nagar, Indore",
       "opens": "06:00",
-      "closes": "23:00",
+      "closes": "24:00",
       "lateClose": {
-        "days": [
-          "Fri",
-          "Sat"
-        ],
+        "days": ["Fri", "Sat"],
         "closes": "24:00"
       },
       "closedDays": [],
@@ -56,9 +53,7 @@
       "opens": "07:00",
       "closes": "23:00",
       "lateClose": null,
-      "closedDays": [
-        "Mon"
-      ],
+      "closedDays": ["Mon"],
       "pitches": [
         {
           "id": "PL-F1",
